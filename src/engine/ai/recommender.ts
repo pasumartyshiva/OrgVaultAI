@@ -80,28 +80,28 @@ Group related findings. Return only JSON, no other text.`
 
     return [
       {
-        priority: 'immediate',
+        priority: 'immediate' as const,
         title: 'Address Critical Security Issues',
         findings: criticals,
         estimatedEffort: `${Math.ceil(criticals.length * 0.5)} hours`,
         steps: criticals.slice(0, 5).map((f) => f.recommendation ?? f.title),
       },
       {
-        priority: 'short-term',
+        priority: 'short-term' as const,
         title: 'Remediate Medium Risk Issues',
         findings: mediums,
         estimatedEffort: `${Math.ceil(mediums.length * 0.25)} hours`,
         steps: mediums.slice(0, 5).map((f) => f.recommendation ?? f.title),
       },
       {
-        priority: 'medium-term',
+        priority: 'medium-term' as const,
         title: 'Address Minor Issues',
         findings: minors,
         estimatedEffort: `${Math.ceil(minors.length * 0.1)} hours`,
         steps: minors.slice(0, 5).map((f) => f.recommendation ?? f.title),
       },
       {
-        priority: 'backlog',
+        priority: 'backlog' as const,
         title: 'Technical Debt Reduction',
         findings: techDebt,
         estimatedEffort: `${Math.ceil(techDebt.length * 0.05)} hours`,

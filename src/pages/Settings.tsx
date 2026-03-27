@@ -20,8 +20,6 @@ interface HardwareIdResult {
 export default function Settings() {
   const { addToast, setLicenseStatus } = useUiStore()
   const [licenseKey, setLicenseKey] = useState('')
-  const [apiKey, setApiKey] = useState('')
-  const [showApiKey, setShowApiKey] = useState(false)
 
   const { data: licenseData, refetch: refetchLicense } = useQuery<LicenseStatus>({
     queryKey: ['license-status'],

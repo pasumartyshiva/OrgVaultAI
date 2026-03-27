@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { ChevronDown, ChevronRight, Lightbulb, Code2 } from 'lucide-react'
 import FindingBadge from './FindingBadge'
 import type { Finding } from '../../types/finding.types'
-import { cn } from '../../lib/utils'
 
 export default function FindingCard({ finding }: { finding: Finding }) {
   const [expanded, setExpanded] = useState(false)

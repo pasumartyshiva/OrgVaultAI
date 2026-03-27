@@ -82,7 +82,8 @@ export class MetadataFetcher {
     members: string[]
   ): Promise<FetchedMetadata[]> {
     try {
-      const result = await this.conn.metadata.read(metadataType, members)
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      const result = await (this.conn.metadata as any).read(metadataType, members)
       const items = Array.isArray(result) ? result : [result]
 
       return items.map((item, idx) => ({
@@ -99,13 +100,15 @@ export class MetadataFetcher {
   /**
    * Runs a SOQL query with automatic pagination via queryMore
    */
-  async queryAll<T>(soql: string): Promise<T[]> {
+  async queryAll<T extends object>(soql: string): Promise<T[]> {
     const records: T[] = []
-    let result = await this.conn.query<T>(soql)
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    let result = await (this.conn as any).query(soql) as { records: T[]; done: boolean; nextRecordsUrl?: string }
     records.push(...result.records)
 
     while (!result.done && result.nextRecordsUrl) {
-      result = await this.conn.queryMore<T>(result.nextRecordsUrl)
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      result = await (this.conn as any).queryMore(result.nextRecordsUrl)
       records.push(...result.records)
     }
 

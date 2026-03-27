@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import type { Scan, ScanProgress, ScanStatus } from '../types/scan.types'
+import type { Scan, ScanProgress } from '../types/scan.types'
 import type { Finding } from '../types/finding.types'
 
 interface ScanState {
@@ -25,7 +25,7 @@ interface ScanState {
   reset: () => void
 }
 
-export const useScanStore = create<ScanState>()((set, get) => ({
+export const useScanStore = create<ScanState>()(set => ({
   currentScanId: null,
   currentProgress: null,
   scanHistory: [],

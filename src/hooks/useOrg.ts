@@ -15,7 +15,7 @@ interface OrgActionResult {
 }
 
 export function useOrgs() {
-  const { setOrgs, setLoading, setError } = useOrgStore()
+  const { setOrgs } = useOrgStore()
 
   return useQuery<OrgListResult>({
     queryKey: ['orgs'],

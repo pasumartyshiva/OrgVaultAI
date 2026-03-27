@@ -5,7 +5,7 @@ import type { Finding } from '../types/finding.types'
 import { riskScoreToLevel } from '../lib/utils'
 
 export class ReportGenerator {
-  async generate(config: ReportConfig, data: ReportData): Promise<string> {
+  async generate(_config: ReportConfig, data: ReportData): Promise<string> {
     const templatePath = path.join(__dirname, 'templates', 'executive.html')
     let template = fs.readFileSync(templatePath, 'utf-8')
 

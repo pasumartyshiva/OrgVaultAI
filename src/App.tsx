@@ -8,7 +8,6 @@ import ScanHistory from './pages/ScanHistory'
 import OrgManager from './pages/OrgManager'
 import Settings from './pages/Settings'
 import Report from './pages/Report'
-import { useUiStore } from './store/ui.store'
 import { useOrgStore } from './store/org.store'
 
 declare global {
@@ -60,7 +59,6 @@ declare global {
 }
 
 export default function App() {
-  const sidebar = useUiStore((s) => s.sidebar)
   const { setOrgs } = useOrgStore()
 
   // Load orgs on startup (if running in Electron)

@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
-import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer, Legend } from 'recharts'
+import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer } from 'recharts'
 
 const CATEGORY_COLORS: Record<string, string> = {
   sharing: '#6272f1',

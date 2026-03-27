@@ -21,11 +21,6 @@ const DANGEROUS_PERMISSIONS = [
   'ManageExchangeConfig',
 ]
 
-const RISKY_API_PERMISSIONS = [
-  'ApiEnabled',
-  'ApiUserOnly',
-]
-
 export class PermissionsAnalyzer {
   analyze(params: {
     scanId: string

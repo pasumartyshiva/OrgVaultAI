@@ -1,5 +1,4 @@
 import type { Finding } from '../../types/finding.types'
-import { v4 as uuidv4 } from 'uuid'
 import sharingRules from '../../rules/sharing.rules.json'
 
 export interface SharingAnalysisInput {

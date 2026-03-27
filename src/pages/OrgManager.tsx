@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
-import { Building2, Plus, Trash2, Wifi, WifiOff, KeyRound, Globe } from 'lucide-react'
+import { Building2, Plus, Trash2, Wifi, KeyRound, Globe } from 'lucide-react'
 import { useOrgStore } from '../store/org.store'
 import { useUiStore } from '../store/ui.store'
 import EmptyState from '../components/common/EmptyState'
