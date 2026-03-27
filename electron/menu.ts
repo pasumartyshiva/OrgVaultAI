@@ -30,7 +30,7 @@ export function setupMenu(mainWindow: BrowserWindow): void {
       submenu: [
         {
           label: 'New Scan',
-          accelerator: 'CmdOrCtrl+N',
+          accelerator: 'CmdOrCtrl+R',
           click: () => mainWindow.webContents.send('menu:new-scan'),
         },
         {

@@ -1,10 +1,8 @@
 import { ipcMain, BrowserWindow } from 'electron'
 import { v4 as uuidv4 } from 'uuid'
 import { DatabaseService } from '../services/database.service'
-import { KeychainService } from '../services/keychain.service'
 
 const db = DatabaseService.getInstance()
-const keychain = KeychainService.getInstance()
 
 const activeScanControllers = new Map<string, AbortController>()
 
@@ -273,6 +271,3 @@ function generateMockFindings(scanId: string, orgId: string, scanType: string) {
   return findings
 }
 
-function uuidv4(): string {
-  return require('crypto').randomUUID()
-}

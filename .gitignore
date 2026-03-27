@@ -69,4 +69,9 @@ reports/
 # Keys — NEVER commit private keys
 *.pem
 *.key
+*.p12
 private_key.txt
+
+# Mock data — contains synthetic org data, not for version control
+mock-data/metadata/
+mock-data/orgs/

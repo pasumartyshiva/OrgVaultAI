@@ -1,4 +1,4 @@
-import { ipcMain, BrowserWindow, shell } from 'electron'
+import { ipcMain, shell } from 'electron'
 import { v4 as uuidv4 } from 'uuid'
 import * as http from 'http'
 import * as url from 'url'

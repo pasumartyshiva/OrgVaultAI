@@ -1,9 +1,9 @@
 import { autoUpdater } from 'electron-updater'
 import { BrowserWindow } from 'electron'
-import log from 'electron-log'
 
 export function setupUpdater(): void {
-  autoUpdater.logger = log
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  autoUpdater.logger = console as any
   autoUpdater.autoDownload = false
   autoUpdater.autoInstallOnAppQuit = true
 
@@ -21,7 +21,7 @@ export function setupUpdater(): void {
 
   autoUpdater.on('error', (err) => {
     sendToMainWindow('update:error', err.message)
-    log.error('Auto-updater error:', err)
+    console.error('Auto-updater error:', err)
   })
 
   autoUpdater.on('download-progress', (progress) => {
@@ -35,7 +35,7 @@ export function setupUpdater(): void {
   // Check for updates on startup (after a small delay)
   setTimeout(() => {
     autoUpdater.checkForUpdates().catch(err => {
-      log.error('Failed to check for updates:', err)
+      console.error('Failed to check for updates:', err)
     })
   }, 10000)
 }

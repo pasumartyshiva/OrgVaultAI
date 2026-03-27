@@ -1,4 +1,4 @@
-import { app, BrowserWindow, shell, ipcMain } from 'electron'
+import { app, BrowserWindow, shell } from 'electron'
 import path from 'path'
 import { setupMenu } from './menu'
 import { registerOrgIpc } from './ipc/org.ipc'

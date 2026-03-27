@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <!-- Allow JIT compilation (required by Electron's V8) -->
+    <key>com.apple.security.cs.allow-jit</key>
+    <true/>
+
+    <!-- Allow unsigned executable memory (required by Electron) -->
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+    <true/>
+
+    <!-- Disable library validation (required for native modules: keytar, better-sqlite3) -->
+    <key>com.apple.security.cs.disable-library-validation</key>
+    <true/>
+
+    <!-- Allow outbound network connections (Salesforce API, license server, Claude API) -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+
+    <!-- No inbound server connections needed -->
+    <key>com.apple.security.network.server</key>
+    <false/>
+
+    <!-- Keychain access for secure token storage -->
+    <key>com.apple.security.keychain-access-groups</key>
+    <array>
+      <string>$(AppIdentifierPrefix)com.orgvaultai.app</string>
+    </array>
+
+    <!-- File access for reading private keys (JWT auth flow) -->
+    <key>com.apple.security.files.user-selected.read-only</key>
+    <true/>
+
+    <!-- File write for PDF reports and scan exports -->
+    <key>com.apple.security.files.downloads.read-write</key>
+    <true/>
+  </dict>
+</plist>
