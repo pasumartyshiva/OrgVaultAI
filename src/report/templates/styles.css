@@ -1,0 +1,235 @@
+/* OrgVault AI Report Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --brand: #6272f1;
+  --critical: #ef4444;
+  --medium: #f97316;
+  --minor: #eab308;
+  --tech-debt: #6b7280;
+  --bg: #ffffff;
+  --surface: #f9fafb;
+  --border: #e5e7eb;
+  --text: #111827;
+  --text-muted: #6b7280;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ─── Cover Page ─────────────────────────────────────────────── */
+.cover-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 48px;
+  background: linear-gradient(135deg, #0f1117 0%, #1a1f36 100%);
+  color: #fff;
+  page-break-after: always;
+}
+
+.cover-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.shield-icon { font-size: 24px; }
+.brand-name { color: #6272f1; }
+
+.cover-content { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+.report-title {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.org-name {
+  font-size: 24px;
+  font-weight: 600;
+  color: #6272f1;
+  margin-bottom: 8px;
+}
+
+.org-url { color: #9ca3af; font-size: 14px; margin-bottom: 48px; }
+
+.cover-meta {
+  display: flex;
+  gap: 48px;
+  margin-bottom: 60px;
+  padding: 24px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.meta-label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #9ca3af; margin-bottom: 4px; }
+.meta-value { font-size: 15px; font-weight: 600; color: #fff; }
+
+.risk-score-hero {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 32px 48px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.1);
+  align-self: flex-start;
+}
+
+.risk-number { font-size: 72px; font-weight: 800; line-height: 1; }
+.risk-label { font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; color: #9ca3af; }
+.risk-level { font-size: 18px; font-weight: 700; }
+
+.risk-Critical .risk-number, .risk-Critical .risk-level { color: #ef4444; }
+.risk-High .risk-number, .risk-High .risk-level { color: #f97316; }
+.risk-Medium .risk-number, .risk-Medium .risk-level { color: #eab308; }
+.risk-Low .risk-number, .risk-Low .risk-level { color: #22c55e; }
+
+.confidentiality-notice {
+  text-align: center;
+  font-size: 11px;
+  color: #6b7280;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 48px;
+}
+
+/* ─── Sections ────────────────────────────────────────────────── */
+.section {
+  padding: 40px 48px;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--brand);
+  display: inline-block;
+}
+
+/* ─── Stats Grid ──────────────────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.stat-number { font-size: 40px; font-weight: 800; line-height: 1; margin-bottom: 6px; }
+.stat-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); font-weight: 600; }
+
+.stat-card.critical { background: #fef2f2; border-color: #fecaca; }
+.stat-card.critical .stat-number { color: var(--critical); }
+.stat-card.medium { background: #fff7ed; border-color: #fed7aa; }
+.stat-card.medium .stat-number { color: var(--medium); }
+.stat-card.minor { background: #fefce8; border-color: #fef08a; }
+.stat-card.minor .stat-number { color: var(--minor); }
+.stat-card.total { background: var(--surface); }
+.stat-card.total .stat-number { color: var(--text); }
+
+/* ─── AI Summary ─────────────────────────────────────────────── */
+.ai-summary {
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8eeff 100%);
+  border: 1px solid #c7d7fe;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.ai-summary h3 {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand);
+  margin-bottom: 12px;
+}
+
+.ai-summary p { color: var(--text); line-height: 1.7; }
+
+/* ─── Findings Table ─────────────────────────────────────────── */
+.findings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.findings-table th {
+  text-align: left;
+  padding: 10px 12px;
+  background: var(--surface);
+  border-bottom: 2px solid var(--border);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.findings-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.findings-table tr:nth-child(even) td { background: var(--surface); }
+
+.severity-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.severity-badge.critical { background: #fee2e2; color: #b91c1c; }
+.severity-badge.medium { background: #ffedd5; color: #c2410c; }
+.severity-badge.minor { background: #fef9c3; color: #854d0e; }
+.severity-badge.tech_debt { background: #f3f4f6; color: #374151; }
+
+/* ─── Footer ─────────────────────────────────────────────────── */
+.report-footer {
+  padding: 24px 48px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
+
+@media print {
+  .cover-page { page-break-after: always; }
+  .section { page-break-inside: avoid; }
+  .findings-table tr { page-break-inside: avoid; }
+}

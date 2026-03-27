@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "category": "permissions",
+  "rules": [
+    { "id": "PERM_001", "name": "ModifyAllData on Non-Admin", "severity": "critical", "enabled": true },
+    { "id": "PERM_002", "name": "ViewAllData on Non-Admin", "severity": "critical", "enabled": true },
+    { "id": "PERM_003", "name": "AuthorApex Granted", "severity": "medium", "enabled": true },
+    { "id": "PERM_004", "name": "ManageUsers on Non-Admin", "severity": "critical", "enabled": true },
+    { "id": "PERM_005", "name": "ResetPasswords on Non-Admin", "severity": "medium", "enabled": true },
+    { "id": "PERM_006", "name": "ManageEncryptionKeys", "severity": "critical", "enabled": true },
+    { "id": "PERM_007", "name": "BulkApiHardDelete", "severity": "medium", "enabled": true },
+    { "id": "PERM_010", "name": "ModifyAllRecords on Object", "severity": "medium", "enabled": true }
+  ]
+}

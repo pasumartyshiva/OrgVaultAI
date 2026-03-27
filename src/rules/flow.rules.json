@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "category": "flows",
+  "rules": [
+    { "id": "FLOW_001", "name": "System Mode Without Sharing", "severity": "critical", "enabled": true },
+    { "id": "FLOW_002", "name": "System Mode With Sharing", "severity": "medium", "enabled": true },
+    { "id": "FLOW_003", "name": "Obsolete Flow Not Deleted", "severity": "tech_debt", "enabled": true },
+    { "id": "FLOW_004", "name": "Record-Triggered Flow No Error Handler", "severity": "minor", "enabled": true }
+  ]
+}

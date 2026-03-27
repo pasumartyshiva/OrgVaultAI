@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "category": "agentforce",
+  "rules": [
+    { "id": "AGENT_001", "name": "Unconfirmed DML Actions", "severity": "critical", "enabled": true },
+    { "id": "AGENT_002", "name": "Agent on External Channel", "severity": "medium", "enabled": true },
+    { "id": "AGENT_003", "name": "Inadequate Topic Description", "severity": "minor", "enabled": true },
+    { "id": "AGENT_004", "name": "No Channel Restrictions", "severity": "medium", "enabled": true }
+  ]
+}

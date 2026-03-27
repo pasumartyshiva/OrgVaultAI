@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "category": "lwc",
+  "rules": [
+    { "id": "LWC_001", "name": "innerHTML Assignment XSS", "severity": "critical", "enabled": true },
+    { "id": "LWC_002", "name": "lwc:dom Manual Mode", "severity": "medium", "enabled": true },
+    { "id": "LWC_003", "name": "Hardcoded Salesforce URL", "severity": "medium", "enabled": true },
+    { "id": "LWC_004", "name": "console.log in Production", "severity": "tech_debt", "enabled": true },
+    { "id": "LWC_005", "name": "eval() Usage", "severity": "critical", "enabled": true }
+  ]
+}

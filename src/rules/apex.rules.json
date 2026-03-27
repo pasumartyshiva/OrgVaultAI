@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "category": "apex",
+  "rules": [
+    { "id": "APEX_001", "name": "SOQL Injection", "severity": "critical", "enabled": true },
+    { "id": "APEX_002", "name": "SOSL Injection", "severity": "critical", "enabled": true },
+    { "id": "APEX_010", "name": "DML Inside Loop", "severity": "medium", "enabled": true },
+    { "id": "APEX_011", "name": "SOQL Inside Loop", "severity": "medium", "enabled": true },
+    { "id": "APEX_020", "name": "Without Sharing Class", "severity": "medium", "enabled": true },
+    { "id": "APEX_021", "name": "No Sharing Declaration", "severity": "minor", "enabled": true },
+    { "id": "APEX_022", "name": "Hardcoded Salesforce ID", "severity": "medium", "enabled": true },
+    { "id": "APEX_023", "name": "Hardcoded URL", "severity": "medium", "enabled": true },
+    { "id": "APEX_030", "name": "Callout in Trigger", "severity": "critical", "enabled": true },
+    { "id": "APEX_031", "name": "Callout Without Timeout", "severity": "minor", "enabled": true },
+    { "id": "APEX_040", "name": "Empty Catch Block", "severity": "medium", "enabled": true },
+    { "id": "APEX_041", "name": "Catch Exception Too Broad", "severity": "minor", "enabled": true },
+    { "id": "APEX_050", "name": "Sensitive Data in Debug", "severity": "critical", "enabled": true },
+    { "id": "APEX_051", "name": "System.debug in Production", "severity": "tech_debt", "enabled": true },
+    { "id": "APEX_060", "name": "Large Commented Code Block", "severity": "tech_debt", "enabled": true },
+    { "id": "APEX_061", "name": "TODO/FIXME Comments", "severity": "tech_debt", "enabled": true }
+  ]
+}

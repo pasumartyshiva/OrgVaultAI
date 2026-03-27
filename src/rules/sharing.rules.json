@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "category": "sharing",
+  "rules": [
+    {
+      "id": "SHARE_001",
+      "name": "OWD Public Read/Write",
+      "description": "{object} Organization-Wide Default is set to Public Read/Write, exposing all records to all users",
+      "severity": "critical",
+      "recommendation": "Change OWD to Private and configure sharing rules for required access",
+      "enabled": true,
+      "tags": ["owd", "sharing", "data-access"]
+    },
+    {
+      "id": "SHARE_002",
+      "name": "Sensitive Object Public Read OWD",
+      "description": "Sensitive object has Public Read OWD",
+      "severity": "medium",
+      "recommendation": "Set OWD to Private and use role hierarchy or sharing rules",
+      "enabled": true,
+      "tags": ["owd", "pii", "sensitive-data"]
+    },
+    {
+      "id": "SHARE_003",
+      "name": "External Access More Permissive Than Internal",
+      "description": "External OWD exceeds internal OWD access level",
+      "severity": "critical",
+      "recommendation": "External access must never exceed internal access",
+      "enabled": true,
+      "tags": ["owd", "external-users", "community"]
+    },
+    {
+      "id": "SHARE_010",
+      "name": "Sharing Rule Grants All Internal Users",
+      "description": "Sharing rule grants access to All Internal Users group",
+      "severity": "medium",
+      "recommendation": "Restrict sharing rules to specific roles or groups",
+      "enabled": true,
+      "tags": ["sharing-rule", "all-users"]
+    },
+    {
+      "id": "SHARE_011",
+      "name": "Sharing Rule Grants Write Access",
+      "description": "Sharing rule grants Edit/ReadWrite access level",
+      "severity": "minor",
+      "recommendation": "Use Read-Only sharing unless write access is required",
+      "enabled": true,
+      "tags": ["sharing-rule", "write-access"]
+    },
+    {
+      "id": "SHARE_012",
+      "name": "Criteria-Based Sharing Without Conditions",
+      "description": "Criteria-based sharing rule appears to lack field conditions",
+      "severity": "minor",
+      "recommendation": "Add appropriate field conditions to criteria-based sharing rules",
+      "enabled": true,
+      "tags": ["sharing-rule", "criteria"]
+    },
+    {
+      "id": "SHARE_020",
+      "name": "Flat Role Hierarchy",
+      "description": "All roles are at the same level with no parent-child relationships",
+      "severity": "medium",
+      "recommendation": "Structure roles hierarchically to leverage role-based access",
+      "enabled": true,
+      "tags": ["role-hierarchy", "architecture"]
+    },
+    {
+      "id": "SHARE_021",
+      "name": "Too Many Top-Level Roles",
+      "description": "Excessive top-level roles complicates access management",
+      "severity": "minor",
+      "recommendation": "Consolidate under fewer top-level executive roles",
+      "enabled": true,
+      "tags": ["role-hierarchy", "governance"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "category": "techdebt",
+  "rules": [
+    { "id": "TD_001", "name": "Old API Version", "severity": "tech_debt", "enabled": true },
+    { "id": "TD_002", "name": "Large Class", "severity": "tech_debt", "enabled": true },
+    { "id": "TD_003", "name": "No Test Coverage", "severity": "tech_debt", "enabled": true }
+  ]
+}
